@@ -4,8 +4,6 @@
   <img src="./assets/perfil/banner-claro.png" width="100%" alt="Banner editorial de farllir’s con los alias xzp, zap y nyxur, acompañado por los iconos originales de Soi, Rena y Nagi">
 </picture>
 
-# farllir’s
-
 **xzp · zap · nyxur**
 
 Desarrollo herramientas para Node.js y Termux, junto con proyectos de tipografía, renderizado y personajes propios.
