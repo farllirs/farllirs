@@ -1,0 +1,58 @@
+# Personajes originales
+
+## Fichas
+
+<table>
+<tr>
+<td align="center" width="33%">
+<a href="./soi/README.md"><img src="./soi/icono.svg" width="104" alt="Icono actual de Soi Karuse"></a><br>
+<strong><a href="./soi/README.md">Soi Karuse 🐾</a></strong><br>
+<sub>18 años · azul · gatos</sub><br>
+<sub>Despreocupada; algo agresiva</sub>
+</td>
+<td align="center" width="34%">
+<a href="./rena/README.md"><img src="./rena/icono.svg" width="104" alt="Icono original actual de Rena Akanabe"></a><br>
+<strong><a href="./rena/README.md">Rena Akanabe 💀</a></strong><br>
+<sub>18 años · rojo · gótica</sub><br>
+<sub>Calmada, reservada, casi estoica</sub>
+</td>
+<td align="center" width="33%">
+<a href="./nagi/README.md"><img src="./nagi/icono.svg" width="104" alt="Icono actual de Nagí Minasuki"></a><br>
+<strong><a href="./nagi/README.md">Nagí Minasuki ⭐</a></strong><br>
+<sub>17 años · amarillo · estrellas</sub><br>
+<sub>La más agresiva; tsundere y amable</sub>
+</td>
+</tr>
+</table>
+
+Las tres son amigas desde la infancia. Su estilo parte de uniformes escolares personalizados con detalles rebeldes, en amarillo para Nagí, azul para Soi y rojo para Rena. Los iconos actuales aparecen en las fichas y no se reemplazan por los diseños completos.
+
+## Un primer encuentro · borrador de lore
+
+Soi y Rena ya se conocían: sus familias eran amigas y a ellas les tocaba pasar tiempo juntas desde pequeñas. Un día, mientras jugaban en un parque, las dos subieron a la resbaladilla. Fue entonces cuando apareció Nagí.
+
+Nagí se acercó convencida de que la rampa le tocaba a ella. Al ver que ya estaba ocupada, frunció el ceño y reclamó su turno con esa seguridad que, incluso de niña, le salía antes que cualquier saludo.
+
+—Esa resbaladilla es mía. Yo iba a usarla —dijo, sin insultarlas, pero sin dejar mucho espacio para discutir.
+
+Soi la miró un momento, como si no le pareciera un asunto tan importante. Rena, en cambio, se quedó quieta arriba de la rampa. No quería pelear; tampoco pensaba bajarse solo porque una desconocida lo exigiera. Por un instante ninguna se movió. Nagí esperaba que le contestaran mal, y las otras dos no sabían si ella estaba enojada de verdad o solo no encontraba cómo acercarse.
+
+Entonces Rena le propuso algo sencillo: que esperara su turno y luego subiera. Soi añadió, con desgano, que podían turnarse y que la resbaladilla no iba a desaparecer. Nagí todavía parecía molesta, pero la respuesta no era la pelea que esperaba. Bajó un poco la voz y aceptó esperar.
+
+Cuando por fin le tocó, Nagí se deslizó y aterrizó con una sonrisa que intentó esconder enseguida. Soi soltó una risa; Rena también sonrió apenas. La tensión se desarmó sin que ninguna tuviera que pedir perdón por existir allí. Despues de eso se quedaron jugando un rato más. No se hicieron amigas de golpe, pero ese pequeño reclamo fue la primera vez que las tres encontraron una forma de estar juntas.
+
+Este encuentro es un punto de partida temporal. La historia compartida, los detalles del parque y lo que pasó después se irán definiendo con calma.
+
+<!-- pendiente: ilustraciones de Soi, Rena y Nagí cuando eran pequeñas -->
+
+## Uso de los personajes
+
+Se permite usar a los personajes en obras y proyectos sin fines comerciales. Para un uso comercial o con fines de lucro, pídeme permiso primero. El medio de contacto para estas solicitudes queda pendiente.
+
+Consulta las [condiciones provisionales de uso](LICENCIA-PERSONAJES.md).
+
+| Carpeta | Contenido |
+| --- | --- |
+| [`soi/`](soi/README.md) | Ficha, icono actual y diseño completo de Soi Karuse |
+| [`rena/`](rena/README.md) | Ficha, icono actual y diseño completo de Rena Akanabe |
+| [`nagi/`](nagi/README.md) | Ficha, icono actual y diseño completo de Nagí Minasuki |

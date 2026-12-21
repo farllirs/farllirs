@@ -1,0 +1,70 @@
+{
+  "esquema": 1,
+  "generador": "assets/perfil/generar-banner.mjs",
+  "generado_por": "asistente, a petición de farllir’s",
+  "tipografias": [
+    "Bebas Neue",
+    "IBM Plex Mono",
+    "Instrument Serif"
+  ],
+  "materiales": [
+    {
+      "personaje": "Soi",
+      "ruta": "personajes/soi/icono.svg",
+      "sha256": "d89acf56204836a52657c4de0d18ce5064270e2f78610dae040d56a00fc6d2cb",
+      "tratamiento": "incrustado sin editar en la composición"
+    },
+    {
+      "personaje": "Rena",
+      "ruta": "personajes/rena/icono.svg",
+      "sha256": "09c0fe05c2dd12a9771a27d058fa811935debdb27f436a59eb61e56fee8eac55",
+      "tratamiento": "incrustado sin editar en la composición"
+    },
+    {
+      "personaje": "Nagi",
+      "ruta": "personajes/nagi/icono.svg",
+      "sha256": "099835ff4a276af446c2915ac822a307601e78761e1ff712729a6435dcc12405",
+      "tratamiento": "incrustado sin editar en la composición"
+    }
+  ],
+  "motor": {
+    "nombre": "minasuki-render",
+    "version": "1.2.0"
+  },
+  "archivos": [
+    {
+      "ruta": "banner-claro.png",
+      "receta": "banner-perfil-editorial",
+      "formato": "png",
+      "tema": "claro",
+      "ancho": 1200,
+      "alto": 430,
+      "bytes": 39396,
+      "sha256": "1213c4e5d5b45eb830508be58b70dd25fcafa753a97575195ae611e66a7b8121",
+      "alt": "Banner editorial de farllir’s con los alias xzp, zap y nyxur, acompañado por los iconos originales de Soi, Rena y Nagi.",
+      "descripcion": "Composición estática generada con Minasuki Render. Los tres iconos se incrustaron sin alterar sus trazados.",
+      "fidelidad": "imagen estática",
+      "motor": {
+        "nombre": "minasuki-render",
+        "version": "1.2.0"
+      }
+    },
+    {
+      "ruta": "banner-oscuro.png",
+      "receta": "banner-perfil-editorial",
+      "formato": "png",
+      "tema": "oscuro",
+      "ancho": 1200,
+      "alto": 430,
+      "bytes": 39423,
+      "sha256": "ee60db7c6db1da1c700ec859b0e032bd9b073a330084c6880a2029d7352d2186",
+      "alt": "Banner editorial de farllir’s con los alias xzp, zap y nyxur, acompañado por los iconos originales de Soi, Rena y Nagi.",
+      "descripcion": "Composición estática generada con Minasuki Render. Los tres iconos se incrustaron sin alterar sus trazados.",
+      "fidelidad": "imagen estática",
+      "motor": {
+        "nombre": "minasuki-render",
+        "version": "1.2.0"
+      }
+    }
+  ]
+}
