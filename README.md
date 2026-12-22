@@ -86,5 +86,7 @@
   &nbsp;&nbsp;
   <img src="./personajes/nagi/icono.svg" width="22" height="22" alt="Nagí">
   <br>
+  <sub>Símbolos: <img src="./personajes/soi/subicon.svg" width="16" height="16" alt="gato"> Soi · <img src="./personajes/rena/subicon.svg" width="16" height="16" alt="calavera"> Rena · <img src="./personajes/nagi/subicon.svg" width="16" height="16" alt="estrella"> Nagí</sub>
+  <br>
   <sub>Personajes originales de farllir’s · <a href="https://github.com/farllirs">github.com/farllirs</a></sub>
 </p>
