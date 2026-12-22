@@ -4,6 +4,8 @@
   <img src="./assets/perfil/banner-claro.png" width="100%" alt="Banner editorial de farllir’s con los alias xzp, zap y nyxur, acompañado por los iconos originales de Soi, Rena y Nagi">
 </picture>
 
+# farllir’s
+
 **xzp · zap · nyxur**
 
 Desarrollo herramientas para Node.js y Termux, junto con proyectos de tipografía, renderizado y personajes propios.
@@ -30,9 +32,9 @@ Desarrollo herramientas para Node.js y Termux, junto con proyectos de tipografí
 <p>CLI visual para Termux y Linux, con navegación de archivos, temas y herramientas de contexto. <a href="https://www.npmjs.com/package/@nyxur/xzp">Paquete @nyxur/xzp</a>.</p>
 </td>
 <td width="50%">
-<a href="https://github.com/farllirs/karuse"><img src="./assets/proyectos/karuse.svg" width="100%" alt="Imagen oficial de Karuse: bóveda local de secretos para Node.js y Python"></a>
-<h3><a href="https://github.com/farllirs/karuse">Karuse</a></h3>
-<p>Bóveda local de secretos para Node.js y Python.</p>
+<a href="https://github.com/farllirs/files"><img src="./assets/proyectos/files-banner.png" width="100%" alt="Banner de files, explorador local de archivos para Termux y Node.js"></a>
+<h3><a href="https://github.com/farllirs/files">files</a></h3>
+<p>Explorador de archivos local para Termux y Node.js: ir a cualquier ruta, editar, previsualizar, copiar, comprimir y buscar.</p>
 </td>
 </tr>
 </table>
