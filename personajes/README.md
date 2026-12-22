@@ -1,26 +1,36 @@
-# Personajes originales
+# <img src="./soi/icono.svg" width="26" height="26" alt="" align="top"> Personajes originales
+
+<p align="center">
+  <img src="./soi/icono.svg" width="84" alt="Soi">
+  &nbsp;&nbsp;&nbsp;
+  <img src="./rena/icono.svg" width="84" alt="Rena">
+  &nbsp;&nbsp;&nbsp;
+  <img src="./nagi/icono.svg" width="84" alt="Nagí">
+</p>
+
+<p align="center"><sub>Soi · Rena · Nagí — amigas desde la infancia</sub></p>
 
 ## Fichas
 
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="./soi/README.md"><img src="./soi/icono.svg" width="104" alt="Icono actual de Soi Karuse"></a><br>
-<strong><a href="./soi/README.md">Soi Karuse 🐾</a></strong><br>
+<a href="./soi/README.md"><img src="./soi/icono.svg" width="112" alt="Soi Karuse"></a><br><br>
+<strong><a href="./soi/README.md">Soi Karuse</a></strong><br>
 <sub>18 años · azul · gatos</sub><br>
 <sub>Despreocupada; algo agresiva</sub>
 </td>
 <td align="center" width="34%">
-<a href="./rena/README.md"><img src="./rena/icono.svg" width="104" alt="Icono original actual de Rena Akanabe"></a><br>
-<strong><a href="./rena/README.md">Rena Akanabe 💀</a></strong><br>
+<a href="./rena/README.md"><img src="./rena/icono.svg" width="112" alt="Rena Akanabe"></a><br><br>
+<strong><a href="./rena/README.md">Rena Akanabe</a></strong><br>
 <sub>18 años · rojo · gótica</sub><br>
 <sub>Calmada, reservada, casi estoica</sub>
 </td>
 <td align="center" width="33%">
-<a href="./nagi/README.md"><img src="./nagi/icono.svg" width="104" alt="Icono actual de Nagí Minasuki"></a><br>
-<strong><a href="./nagi/README.md">Nagí Minasuki ⭐</a></strong><br>
+<a href="./nagi/README.md"><img src="./nagi/icono.svg" width="112" alt="Nagí Minasuki"></a><br><br>
+<strong><a href="./nagi/README.md">Nagí Minasuki</a></strong><br>
 <sub>17 años · amarillo · estrellas</sub><br>
-<sub>La más agresiva; tsundere y amable</sub>
+<sub>Intensa; tsundere y amable</sub>
 </td>
 </tr>
 </table>
@@ -39,20 +49,26 @@ Soi la miró un momento, como si no le pareciera un asunto tan importante. Rena,
 
 Entonces Rena le propuso algo sencillo: que esperara su turno y luego subiera. Soi añadió, con desgano, que podían turnarse y que la resbaladilla no iba a desaparecer. Nagí todavía parecía molesta, pero la respuesta no era la pelea que esperaba. Bajó un poco la voz y aceptó esperar.
 
-Cuando por fin le tocó, Nagí se deslizó y aterrizó con una sonrisa que intentó esconder enseguida. Soi soltó una risa; Rena también sonrió apenas. La tensión se desarmó sin que ninguna tuviera que pedir perdón por existir allí. Despues de eso se quedaron jugando un rato más. No se hicieron amigas de golpe, pero ese pequeño reclamo fue la primera vez que las tres encontraron una forma de estar juntas.
+Cuando por fin le tocó, Nagí se deslizó y aterrizó con una sonrisa que intentó esconder enseguida. Soi soltó una risa; Rena también sonrió apenas. La tensión se desarmó sin que ninguna tuviera que pedir perdón por existir allí. Después de eso se quedaron jugando un rato más. No se hicieron amigas de golpe, pero ese pequeño reclamo fue la primera vez que las tres encontraron una forma de estar juntas.
 
-Este encuentro es un punto de partida temporal. La historia compartida, los detalles del parque y lo que pasó después se irán definiendo con calma.
+<sub>Este encuentro es un punto de partida temporal. La historia compartida, los detalles del parque y lo que pasó después se irán definiendo con calma.</sub>
 
 <!-- pendiente: ilustraciones de Soi, Rena y Nagí cuando eran pequeñas -->
 
 ## Uso de los personajes
 
-Se permite usar a los personajes en obras y proyectos sin fines comerciales. Para un uso comercial o con fines de lucro, pídeme permiso primero. El medio de contacto para estas solicitudes queda pendiente.
-
-Consulta las [condiciones provisionales de uso](LICENCIA-PERSONAJES.md).
+Se permite usar a los personajes en obras y proyectos **sin fines comerciales**. Para un uso comercial o con fines de lucro, pídeme permiso primero. El medio de contacto para estas solicitudes queda pendiente. Ver [condiciones provisionales de uso](LICENCIA-PERSONAJES.md).
 
 | Carpeta | Contenido |
 | --- | --- |
 | [`soi/`](soi/README.md) | Ficha, icono actual y diseño completo de Soi Karuse |
 | [`rena/`](rena/README.md) | Ficha, icono actual y diseño completo de Rena Akanabe |
 | [`nagi/`](nagi/README.md) | Ficha, icono actual y diseño completo de Nagí Minasuki |
+
+<p align="center">
+  <sub>
+    <img src="./soi/icono.svg" width="16" height="16" alt="" align="top"> Soi &nbsp;·&nbsp;
+    <img src="./rena/icono.svg" width="16" height="16" alt="" align="top"> Rena &nbsp;·&nbsp;
+    <img src="./nagi/icono.svg" width="16" height="16" alt="" align="top"> Nagí — personajes originales de farllir’s
+  </sub>
+</p>

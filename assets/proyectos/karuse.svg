@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="hero-title hero-desc">
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description>
+        <dc:creator>farllirs</dc:creator>
+        <dc:publisher>farllirs</dc:publisher>
+        <dc:source>https://github.com/farllirs</dc:source>
+        <dc:rights>Proveedor: farllirs - https://github.com/farllirs</dc:rights>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
   <title id="hero-title">Karuse: los nombres viajan, los secretos no</title>
   <desc id="hero-desc">En el archivo .env viaja un token karuse_; el valor real permanece cifrado en ~/.karuse/vault.kv y solo se resuelve con una sesión local abierta en esta máquina.</desc>
 

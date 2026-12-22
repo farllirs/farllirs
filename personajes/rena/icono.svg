@@ -3,6 +3,17 @@
      viewBox="0 0 1151 1080"
      width="1151"
      height="1080"
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description>
+        <dc:creator>farllirs</dc:creator>
+        <dc:publisher>farllirs</dc:publisher>
+        <dc:source>https://github.com/farllirs</dc:source>
+        <dc:rights>Proveedor: farllirs - https://github.com/farllirs</dc:rights>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
      fill="none">
   <title>Anime girl silhouette icon</title>
   <g transform="translate(-48,1210.47) scale(0.1,-0.1)"

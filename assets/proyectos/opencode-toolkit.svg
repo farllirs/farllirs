@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description>
+        <dc:creator>farllirs</dc:creator>
+        <dc:publisher>farllirs</dc:publisher>
+        <dc:source>https://github.com/farllirs</dc:source>
+        <dc:rights>Proveedor: farllirs - https://github.com/farllirs</dc:rights>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
   <title id="title">Agente XZP: el toolkit dentro del agente</title>
   <desc id="desc">El agente XZP usa el toolkit del canal agent de @nyxur/xzp: archivos (read, ls, find, grep), edición (write, patch), seguridad (trash, undo, audit), datos (json), ejecución (exec) y red (http), además de contexto, árbol y almacenamiento Android. Actúa como respaldo si una función de OpenCode falla.</desc>
 
