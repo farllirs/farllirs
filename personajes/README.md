@@ -14,22 +14,25 @@
 
 <table>
 <tr>
-<td align="center" width="33%">
-<a href="./soi/README.md"><img src="./soi/icono.svg" width="112" alt="Soi Karuse"></a><br><br>
+<td align="center" width="33%" valign="top">
+<a href="./soi/README.md"><img src="./soi/icono.svg" width="104" alt="Soi Karuse"></a><br>
+<img src="./soi/subicon.svg" width="20" alt="gato"><br>
 <strong><a href="./soi/README.md">Soi Karuse</a></strong><br>
-<sub>18 años · azul · gatos</sub><br>
+<sub>1.70 m · 18 años · Azul · Gatos</sub><br>
 <sub>Despreocupada; algo agresiva</sub>
 </td>
-<td align="center" width="34%">
-<a href="./rena/README.md"><img src="./rena/icono.svg" width="112" alt="Rena Akanabe"></a><br><br>
+<td align="center" width="34%" valign="top">
+<a href="./rena/README.md"><img src="./rena/icono.svg" width="104" alt="Rena Akanabe"></a><br>
+<img src="./rena/subicon.svg" width="20" alt="calavera"><br>
 <strong><a href="./rena/README.md">Rena Akanabe</a></strong><br>
-<sub>18 años · rojo · gótica</sub><br>
+<sub>1.77 m · 18 años · Rojo · Gótica</sub><br>
 <sub>Calmada, reservada, casi estoica</sub>
 </td>
-<td align="center" width="33%">
-<a href="./nagi/README.md"><img src="./nagi/icono.svg" width="112" alt="Nagí Minasuki"></a><br><br>
+<td align="center" width="33%" valign="top">
+<a href="./nagi/README.md"><img src="./nagi/icono.svg" width="104" alt="Nagí Minasuki"></a><br>
+<img src="./nagi/subicon.svg" width="20" alt="estrella"><br>
 <strong><a href="./nagi/README.md">Nagí Minasuki</a></strong><br>
-<sub>17 años · amarillo · estrellas</sub><br>
+<sub>1.65 m · 17 años · Amarillo · Estrellas</sub><br>
 <sub>Intensa; tsundere y amable</sub>
 </td>
 </tr>
@@ -61,14 +64,14 @@ Se permite usar a los personajes en obras y proyectos **sin fines comerciales**.
 
 | Carpeta | Contenido |
 | --- | --- |
-| [`soi/`](soi/README.md) | Ficha, icono actual y diseño completo de Soi Karuse |
-| [`rena/`](rena/README.md) | Ficha, icono actual y diseño completo de Rena Akanabe |
-| [`nagi/`](nagi/README.md) | Ficha, icono actual y diseño completo de Nagí Minasuki |
+| [`soi/`](soi/README.md) | Ficha, icono, sub-icono y diseño completo de Soi Karuse |
+| [`rena/`](rena/README.md) | Ficha, icono, sub-icono y diseño completo de Rena Akanabe |
+| [`nagi/`](nagi/README.md) | Ficha, icono, sub-icono y diseño completo de Nagí Minasuki |
 
 <p align="center">
   <sub>
     <img src="./soi/icono.svg" width="16" height="16" alt="" align="top"> Soi &nbsp;·&nbsp;
     <img src="./rena/icono.svg" width="16" height="16" alt="" align="top"> Rena &nbsp;·&nbsp;
-    <img src="./nagi/icono.svg" width="16" height="16" alt="" align="top"> Nagí — personajes originales de farllir’s
+    <img src="./nagi/icono.svg" width="16" height="16" alt="" align="top"> Nagí — personajes originales de farllir's
   </sub>
 </p>
