@@ -10,60 +10,84 @@
   "materiales": [
     {
       "personaje": "Soi",
+      "tipo": "icono",
       "ruta": "personajes/soi/icono.svg",
-      "sha256": "d89acf56204836a52657c4de0d18ce5064270e2f78610dae040d56a00fc6d2cb",
+      "sha256": "976f1814984306f17a6c52228e5ea15c2155ab55667580d715ca50001e84c3e4",
+      "tratamiento": "incrustado sin editar en la composición"
+    },
+    {
+      "personaje": "Soi",
+      "tipo": "subicono",
+      "ruta": "personajes/soi/subicon.svg",
+      "sha256": "e28f731c244237e7f72b7d7eb55ab3d49bed02a2ad5c84d85f27e0b705362d78",
       "tratamiento": "incrustado sin editar en la composición"
     },
     {
       "personaje": "Rena",
+      "tipo": "icono",
       "ruta": "personajes/rena/icono.svg",
-      "sha256": "09c0fe05c2dd12a9771a27d058fa811935debdb27f436a59eb61e56fee8eac55",
+      "sha256": "ee77f15018711e895107708ff4124a6786f8bd2cdd7bcf8911edb5f30820d150",
       "tratamiento": "incrustado sin editar en la composición"
     },
     {
-      "personaje": "Nagi",
+      "personaje": "Rena",
+      "tipo": "subicono",
+      "ruta": "personajes/rena/subicon.svg",
+      "sha256": "81067fac741e5b4ee8e92c5567f3b947ac9237e2a6266b20c3fd7a80abfb5723",
+      "tratamiento": "incrustado sin editar en la composición"
+    },
+    {
+      "personaje": "Nagí",
+      "tipo": "icono",
       "ruta": "personajes/nagi/icono.svg",
-      "sha256": "099835ff4a276af446c2915ac822a307601e78761e1ff712729a6435dcc12405",
+      "sha256": "48a76a247b2e74181c162f034510e1bbfa1888c95eb25686338f67881fec910d",
+      "tratamiento": "incrustado sin editar en la composición"
+    },
+    {
+      "personaje": "Nagí",
+      "tipo": "subicono",
+      "ruta": "personajes/nagi/subicon.svg",
+      "sha256": "d2923b4463aa9bce6bfd619f96a6c9158bda197c5d170bdd8a332d05e697f556",
       "tratamiento": "incrustado sin editar en la composición"
     }
   ],
   "motor": {
     "nombre": "minasuki-render",
-    "version": "1.2.0"
+    "version": "1.2.2"
   },
   "archivos": [
     {
       "ruta": "banner-claro.png",
-      "receta": "banner-perfil-editorial",
+      "receta": "banner-perfil-editorial-v2",
       "formato": "png",
       "tema": "claro",
       "ancho": 1200,
-      "alto": 430,
-      "bytes": 39396,
-      "sha256": "1213c4e5d5b45eb830508be58b70dd25fcafa753a97575195ae611e66a7b8121",
-      "alt": "Banner editorial de farllir’s con los alias xzp, zap y nyxur, acompañado por los iconos originales de Soi, Rena y Nagi.",
-      "descripcion": "Composición estática generada con Minasuki Render. Los tres iconos se incrustaron sin alterar sus trazados.",
+      "alto": 460,
+      "bytes": 47003,
+      "sha256": "c88af44f3edb68f978080f71aed6a2861c0dbb3545477588332a0be948517e14",
+      "alt": "Banner de farllir's con los alias xzp, zap y nyxur, la frase Herramientas, render y mundos propios. y las tarjetas de Soi, Rena y Nagi con sus iconos y subiconos originales.",
+      "descripcion": "Composición estática generada con Minasuki Render. Los iconos y subiconos originales de Soi, Rena y Nagi se incrustaron sin alterar sus trazados.",
       "fidelidad": "imagen estática",
       "motor": {
         "nombre": "minasuki-render",
-        "version": "1.2.0"
+        "version": "1.2.2"
       }
     },
     {
       "ruta": "banner-oscuro.png",
-      "receta": "banner-perfil-editorial",
+      "receta": "banner-perfil-editorial-v2",
       "formato": "png",
       "tema": "oscuro",
       "ancho": 1200,
-      "alto": 430,
-      "bytes": 39423,
-      "sha256": "ee60db7c6db1da1c700ec859b0e032bd9b073a330084c6880a2029d7352d2186",
-      "alt": "Banner editorial de farllir’s con los alias xzp, zap y nyxur, acompañado por los iconos originales de Soi, Rena y Nagi.",
-      "descripcion": "Composición estática generada con Minasuki Render. Los tres iconos se incrustaron sin alterar sus trazados.",
+      "alto": 460,
+      "bytes": 46994,
+      "sha256": "e44b59a5697223e94283daddf52ed5e4483ad0b8e779a2a905118a0511e90cfd",
+      "alt": "Banner de farllir's con los alias xzp, zap y nyxur, la frase Herramientas, render y mundos propios. y las tarjetas de Soi, Rena y Nagi con sus iconos y subiconos originales.",
+      "descripcion": "Composición estática generada con Minasuki Render. Los iconos y subiconos originales de Soi, Rena y Nagi se incrustaron sin alterar sus trazados.",
       "fidelidad": "imagen estática",
       "motor": {
         "nombre": "minasuki-render",
-        "version": "1.2.0"
+        "version": "1.2.2"
       }
     }
   ]
