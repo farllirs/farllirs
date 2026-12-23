@@ -76,7 +76,7 @@ function html(theme) {
     <div class="aliases">xzp · zap · nyxur</div>
     <div class="tagline">Herramientas, render y mundos propios.</div>
     <div class="rule"></div>
-    <div class="chips"><div class="chip">Node.js + Termux</div><div class="chip">6 repos</div><div class="chip">5 paquetes npm</div></div>
+    <div class="chips"><div class="chip">Node.js + Termux</div><div class="chip">6 repos</div><div class="chip">2 paquetes npm</div></div>
     <div class="foot">farllirs.com · github.com/farllirs · npmjs.com/~nyxur</div>
   </div></section><div class="characters">${cards}
   </div></main></body></html>`;

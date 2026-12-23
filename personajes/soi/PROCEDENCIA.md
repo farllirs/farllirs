@@ -8,6 +8,7 @@
 ## Diseño completo
 
 - Archivo: `diseno-completo.png`.
-- Recibido de farllir’s en `personajes/_por-recibir/Soi Karuse.png` y trasladado sin editar.
-- SHA-256: `d833b08c086cc9b6dccb2c6293c13b728e4a5f7a92edec4361a178ffe0447365`.
+- Recibido de farllir’s como `Pictures/soi remaster.png` y copiado byte a byte sin editar.
+- SHA-256: `f3c2a6d13762bff6ed545e7ccaaba74a10cf9f0aa43a31741f1b3006ee3a1f2c`.
 - Es una referencia de diseño completa adicional; no sustituye `icono.svg`.
+- Sustituye al diseño anterior de Soi, retirado por indicación de farllir’s el 23 de diciembre de 2026.

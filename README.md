@@ -22,7 +22,7 @@ Desarrollador independiente. Construyo utilidades que caben en el bolsillo —pa
   <a href="https://farllirs.com"><img src="https://img.shields.io/badge/sitio-farllirs.com-3E4FD6?style=flat-square&logo=googlechrome&logoColor=white" alt="Sitio oficial · farllirs.com"></a>
 </p>
 
-<sub>6 repositorios públicos · 5 paquetes en npm · 3 personajes originales</sub>
+<sub>6 repositorios públicos · 2 paquetes activos en npm · 3 personajes originales</sub>
 
 ---
 
@@ -107,9 +107,6 @@ Desarrollador independiente. Construyo utilidades que caben en el bolsillo —pa
 | --- | --- | --- |
 | [`@nyxur/xzp`](https://www.npmjs.com/package/@nyxur/xzp) | `1.4.0` | CLI visual para Termux y Linux con navegación, temas, contexto de proyecto, modo agente y puente entre entornos. |
 | [`@nyxur/opencode`](https://www.npmjs.com/package/@nyxur/opencode) | `1.19.4` | Cliente OpenCode adaptado para Termux/Android con motor integrado, sistema de agentes y skills completas. |
-| [`@nyxur/freebuff`](https://www.npmjs.com/package/@nyxur/freebuff) | `0.0.126` | Launcher de Freebuff para Termux/Android con descarga dinámica y `grun`. |
-| [`dex-termux-cli`](https://www.npmjs.com/package/dex-termux-cli) | `0.5.1` | CLI visual para Termux y Linux: búsqueda guiada, árboles legibles, contexto de proyecto y flujos seguros para Python, Node, PHP, Ruby, Go, Rust y Java. |
-| [`dex-syntax`](https://www.npmjs.com/package/dex-syntax) | `0.2.0` | Resaltado de sintaxis y herramientas para archivos de síntesis del servidor DEX. |
 
 <sub>Versiones publicadas consultadas en <a href="https://www.npmjs.com/~nyxur">npmjs.com/~nyxur</a> el 23 de diciembre de 2026.</sub>
 
@@ -171,7 +168,7 @@ Cuando por fin le tocó, **Nagí** <img src="./personajes/nagi/subicon.svg" widt
 ## Enlaces
 
 - **GitHub** — [github.com/farllirs](https://github.com/farllirs): código, releases e incidencias.
-- **npm** — [npmjs.com/~nyxur](https://www.npmjs.com/~nyxur): paquetes `@nyxur/*` y utilidades.
+- **npm** — [npmjs.com/~nyxur](https://www.npmjs.com/~nyxur): paquetes `@nyxur/xzp` y `@nyxur/opencode`.
 - **Sitio** — [farllirs.com](https://farllirs.com): estudio digital y proyectos.
 - **Personajes** — [fichas, diseños completos y lore](./personajes/README.md).
 

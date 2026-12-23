@@ -7,4 +7,4 @@
 - El generador es `assets/perfil/generar-banner.mjs` y puede regenerar ambos archivos.
 - `activos.json` registra el hash SHA-256 de los iconos, subiconos y banners, además del tema, tamaño y procedencia.
 - Los nombres completos, las historias y los términos de licencia de los personajes siguen pendientes.
-- `datos`: 6 repositorios públicos y 5 paquetes npm contados el 23 de diciembre de 2026.
+- `datos`: 6 repositorios públicos y 2 paquetes activos en npm contados el 23 de diciembre de 2026.
